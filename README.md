@@ -1,5 +1,7 @@
 # Nymphes MIDI Editor
 
+![Nymphes MIDI Editor Front Panel](./docs/Nymphes-Web-MIDI-Editor-Front-Panel.jpg)
+
 A browser-based bidirectional Web MIDI patch editor, modulation matrix controller, and piano roll sequencer for the **Dreadbox Nymphes** 6-voice analog synthesizer.
 
 > **Live app:** `https://soundcodex.github.io/nymphes-midi-editor/`
