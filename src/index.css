@@ -1,0 +1,311 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Inter", "Segoe UI", system-ui, sans-serif;
+  --font-sans: "Inter", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "Inter", "Segoe UI", system-ui, sans-serif;
+  --font-fader: "Barlow Condensed", "Segoe UI", sans-serif;
+}
+
+@theme inline {
+  --color-th-bg: var(--th-bg);
+  --color-th-chrome: var(--th-chrome);
+  --color-th-toolbar: var(--th-toolbar);
+  --color-th-panel: var(--th-panel);
+  --color-th-elevated: var(--th-elevated);
+  --color-th-raised: var(--th-raised);
+  --color-th-well: var(--th-well);
+  --color-th-slot: var(--th-slot);
+  --color-th-ctrl: var(--th-ctrl);
+  --color-th-ctrl-hover: var(--th-ctrl-hover);
+  --color-th-border: var(--th-border);
+  --color-th-border-sub: var(--th-border-sub);
+  --color-th-border-well: var(--th-border-well);
+  --color-th-border-ctrl: var(--th-border-ctrl);
+  --color-th-border-input: var(--th-border-input);
+  --color-th-border-strong: var(--th-border-strong);
+  --color-th-tick-major: var(--th-tick-major);
+  --color-th-tick-minor: var(--th-tick-minor);
+  --color-th-ink: var(--th-ink);
+  --color-th-ink-2: var(--th-ink-2);
+  --color-th-ink-3: var(--th-ink-3);
+  --color-th-ink-muted: var(--th-ink-muted);
+  --color-th-ink-dim: var(--th-ink-dim);
+  --color-th-ink-faint: var(--th-ink-faint);
+  --color-th-on-accent: var(--th-on-accent);
+  --color-th-accent: var(--th-accent);
+  --color-th-accent-hover: var(--th-accent-hover);
+  --color-th-accent-2: var(--th-accent-2);
+  --color-th-accent-2-hi: var(--th-accent-2-hi);
+  --color-th-ivory: var(--th-ivory);
+  --color-th-connected-bg: var(--th-connected-bg);
+  --color-th-connected-bg-hover: var(--th-connected-bg-hover);
+  --color-th-cap: var(--th-cap);
+  --color-th-cap-hover: var(--th-cap-hover);
+  --color-th-cap-drag: var(--th-cap-drag);
+  --color-th-cap-border: var(--th-cap-border);
+  --color-th-cap-line-ivory: var(--th-cap-line-ivory);
+  --color-th-ghost: var(--th-ghost);
+  --color-th-dim-overlay: var(--th-dim-overlay);
+  --color-th-key-black: var(--th-key-black);
+  --color-th-key-black-hover: var(--th-key-black-hover);
+  --color-th-key-black-ink: var(--th-key-black-ink);
+  --color-th-danger-bg: var(--th-danger-bg);
+  --color-th-danger-bg-hover: var(--th-danger-bg-hover);
+  --color-th-danger-border: var(--th-danger-border);
+  --color-th-danger-border-hover: var(--th-danger-border-hover);
+  --color-th-danger-ink: var(--th-danger-ink);
+}
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    /* Core surfaces — Dark Studio (default) */
+    --th-bg: #141518;
+    --th-chrome: #181a1f;
+    --th-toolbar: #16181c;
+    --th-panel: #1b1d21;
+    --th-elevated: #1e2128;
+    --th-raised: #1f2228;
+    --th-well: #101114;
+    --th-slot: #0d0e11;
+    --th-ctrl: #121317;
+    --th-ctrl-hover: #24272f;
+    /* Borders & hairlines */
+    --th-border: #2a2d34;
+    --th-border-sub: #252830;
+    --th-border-well: #24272f;
+    --th-border-ctrl: #282b33;
+    --th-border-input: #2a2e38;
+    --th-border-strong: #4b5160;
+    --th-tick-major: #4a4f5b;
+    --th-tick-minor: #2c3039;
+    /* SVG display grids */
+    --th-grid-line: #1e2128;
+    --th-grid-zero: #1f232b;
+    --th-grid-freq: #191c23;
+    /* Text */
+    --th-ink: #eceef1;
+    --th-ink-2: #cfd4de;
+    --th-ink-3: #aeb5c2;
+    --th-ink-muted: #8d94a3;
+    --th-ink-dim: #7b818f;
+    --th-ink-faint: #6a707d;
+    --th-on-accent: #141518;
+    /* Accents */
+    --th-accent: #e8823a;
+    --th-accent-hover: #f0924f;
+    --th-accent-2: #4ba3a6;
+    --th-accent-2-hi: #9de0e2;
+    --th-ivory: #c9ced8;
+    --th-connected-bg: #1a2525;
+    --th-connected-bg-hover: #1f2d2d;
+    /* Fader caps */
+    --th-cap: #e3e6ec;
+    --th-cap-hover: #f2f4f7;
+    --th-cap-drag: #ffffff;
+    --th-cap-border: #787f8e;
+    --th-cap-line-ivory: #141518;
+    --th-ghost: #6c7382;
+    /* Scrollbars */
+    --th-scroll-thumb: #2e323b;
+    --th-scroll-hover: #424754;
+    --th-piano-scroll: #464c5a;
+    --th-piano-scroll-hover: #61697b;
+    /* Pulse ring & chassis grid */
+    --th-pulse: rgba(232, 130, 58, 0.95);
+    --th-pulse-fade: rgba(232, 130, 58, 0);
+    --th-grid-dot: rgba(255, 255, 255, 0.018);
+    /* Shadows, overlays, piano keys, panic & wheels */
+    --th-toolbar-shadow: 0 8px 20px -6px rgba(0, 0, 0, 0.65);
+    --th-cap-shadow: 0 2px 4px rgba(0, 0, 0, 0.6);
+    --th-dim-overlay: rgba(9, 10, 13, 0.7);
+    --th-key-black: #1a1c22;
+    --th-key-black-hover: #2a2e38;
+    --th-key-black-ink: #8d94a3;
+    --th-danger-bg: #211919;
+    --th-danger-bg-hover: #2c1e1e;
+    --th-danger-border: #3a2a2a;
+    --th-danger-border-hover: #6e3a3a;
+    --th-danger-ink: #e58c8c;
+    --th-wheel-well-edge: #050608;
+    --th-wheel-well-mid: #0b0c10;
+    --th-wheel-cyl-0: #090a0d;
+    --th-wheel-cyl-1: #1b1e25;
+    --th-wheel-cyl-2: #2e333e;
+    --th-wheel-cyl-3: #383e4b;
+    --th-wheel-cyl-4: #262a33;
+    --th-wheel-cyl-5: #14161b;
+    --th-wheel-cyl-6: #07080a;
+    --th-wheel-side-shade: rgba(0, 0, 0, 0.58);
+    --th-wheel-side-shade-r: rgba(0, 0, 0, 0.62);
+    --th-wheel-groove: #050608;
+    --th-wheel-hi: #cfd4de;
+    --th-wheel-notch-bg: #0c0703;
+    --th-wheel-vignette: rgba(0, 0, 0, 0.45);
+  }
+
+  /* Dreadbox Nymphes Blue & Pink (desaturated slate-cobalt + calming mauve, crisp layered depth) */
+  :root[data-theme='nymphes'] {
+    color-scheme: dark;
+    --th-bg: #1e3152;
+    --th-chrome: #192a47;
+    --th-toolbar: #1b2e4d;
+    --th-panel: #2d4a7d;
+    --th-elevated: #375a94;
+    --th-raised: #3d63a1;
+    --th-well: #162540;
+    --th-slot: #121f36;
+    --th-ctrl: #1a2d4f;
+    --th-ctrl-hover: #375a94;
+    --th-border: #4b6ba1;
+    --th-border-sub: #3c5b8f;
+    --th-border-well: #3f5f96;
+    --th-border-ctrl: #436399;
+    --th-border-input: #4b6b9e;
+    --th-border-strong: #d19ec7;
+    --th-tick-major: #d4a2cb;
+    --th-tick-minor: #506fa3;
+    --th-grid-line: #263c63;
+    --th-grid-zero: #355180;
+    --th-grid-freq: #1f3354;
+    --th-ink: #fefefe;
+    --th-ink-2: #f6edf4;
+    --th-ink-3: #ead4e6;
+    --th-ink-muted: #dcb5d5;
+    --th-ink-dim: #cc9cc4;
+    --th-ink-faint: #cfa3c8;
+    --th-on-accent: #162540;
+    --th-accent: #c996c0;
+    --th-accent-hover: #dbb0d4;
+    --th-accent-2: #fefefe;
+    --th-accent-2-hi: #fefefe;
+    --th-ivory: #e8d8e5;
+    --th-connected-bg: #1c3054;
+    --th-connected-bg-hover: #274270;
+    /* Crisp muted cobalt fader caps with soft periwinkle rim & bright white indicator line */
+    --th-cap: #1f365e;
+    --th-cap-hover: #284575;
+    --th-cap-drag: #33568f;
+    --th-cap-border: #8ba3cc;
+    --th-cap-line-ivory: #fefefe;
+    --th-ghost: #d4a2cb;
+    --th-scroll-thumb: #49689c;
+    --th-scroll-hover: #d19ec7;
+    --th-piano-scroll: #49689c;
+    --th-piano-scroll-hover: #d19ec7;
+    --th-pulse: rgba(201, 150, 192, 0.95);
+    --th-pulse-fade: rgba(201, 150, 192, 0);
+    --th-grid-dot: rgba(254, 254, 254, 0.032);
+    /* Calm deep slate-blue shadows, overlays, piano keys, panic & wheels */
+    --th-toolbar-shadow: 0 10px 24px -6px rgba(11, 19, 34, 0.55);
+    --th-cap-shadow: 0 2px 5px rgba(11, 19, 34, 0.58);
+    --th-dim-overlay: rgba(18, 31, 54, 0.68);
+    --th-key-black: #20365c;
+    --th-key-black-hover: #2f4c80;
+    --th-key-black-ink: #dcb5d5;
+    --th-danger-bg: #3e2e54;
+    --th-danger-bg-hover: #503869;
+    --th-danger-border: #996594;
+    --th-danger-border-hover: #d19ec7;
+    --th-danger-ink: #f6c9da;
+    --th-wheel-well-edge: #132038;
+    --th-wheel-well-mid: #1a2d4f;
+    --th-wheel-cyl-0: #162540;
+    --th-wheel-cyl-1: #243c66;
+    --th-wheel-cyl-2: #314f82;
+    --th-wheel-cyl-3: #3b5d96;
+    --th-wheel-cyl-4: #2b4675;
+    --th-wheel-cyl-5: #1f3459;
+    --th-wheel-cyl-6: #152440;
+    --th-wheel-side-shade: rgba(11, 19, 34, 0.52);
+    --th-wheel-side-shade-r: rgba(11, 19, 34, 0.56);
+    --th-wheel-groove: #132038;
+    --th-wheel-hi: #d19ec7;
+    --th-wheel-notch-bg: #15233d;
+    --th-wheel-vignette: rgba(11, 19, 34, 0.48);
+  }
+
+  html,
+  body {
+    background-color: var(--th-bg);
+    color: var(--th-ink);
+    font-family: var(--font-sans);
+    overflow-x: clip;
+  }
+}
+
+/* Precision hairline scrollbar tuned for Windows 11 desktop */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--th-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--th-scroll-thumb);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--th-scroll-hover);
+}
+
+/* Piano roll vertical keyboard scrollbar */
+.piano-scroll {
+  scrollbar-width: auto;
+  scrollbar-color: var(--th-piano-scroll) var(--th-well);
+}
+
+.piano-scroll::-webkit-scrollbar {
+  width: 15px;
+}
+
+.piano-scroll::-webkit-scrollbar-track {
+  background: var(--th-well);
+  border-left: 1px solid var(--th-border-sub);
+}
+
+.piano-scroll::-webkit-scrollbar-thumb {
+  background: var(--th-piano-scroll);
+  border-radius: 7px;
+  border: 3px solid var(--th-well);
+}
+
+.piano-scroll::-webkit-scrollbar-thumb:hover {
+  background: var(--th-piano-scroll-hover);
+}
+
+/* Subtle anodized panel grain without images */
+.chassis-grid {
+  background-image: linear-gradient(to right, var(--th-grid-dot) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--th-grid-dot) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.tabular-nums,
+.font-mono {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes hwPulseRing {
+  0% {
+    box-shadow: 0 0 0 2px var(--th-pulse);
+  }
+  100% {
+    box-shadow: 0 0 0 0 var(--th-pulse-fade);
+  }
+}
+
+.hw-flash {
+  animation: hwPulseRing 520ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hw-flash {
+    animation: none;
+  }
+}

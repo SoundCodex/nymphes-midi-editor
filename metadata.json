@@ -1,0 +1,6 @@
+{
+  "name": "Nymphes MIDI Editor",
+  "description": "Bidirectional Web MIDI patch editor and modulation matrix controller for the Dreadbox Nymphes 6-voice analog synthesizer on Windows 11.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
